@@ -1,0 +1,52 @@
+Black Souls APK Shell — licensing
+=================================
+
+Original shell code in this repository
+--------------------------------------
+Copyright (C) the Portify contributors.
+
+The original code in this repository (the Android shell under
+id.portify.blacksouls and the tools under tools/) is free software: you can
+redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of
+the License, or (at your option) any later version.
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+more details.
+
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+Bundled / linked engine: mkxp-z
+-------------------------------
+This shell is built around mkxp-z (package com.hatkid.mkxpz.*), which is
+licensed under the GNU General Public License, version 2 or (at your
+option) any later version:
+
+SPDX-License-Identifier: GPL-2.0-or-later
+
+Full license text: https://www.gnu.org/licenses/gpl-2.0.txt
+
+mkxp-z is linked with OpenSSL. Because of that combination, a distributed
+combined binary (the APK) is effectively governed by GPLv3 terms: anyone
+distributing the APK must comply with GPLv3, including providing the
+complete corresponding source code for the combined work and preserving all
+copyright and license notices. Do not distribute a built APK unless the
+corresponding source (shell + pinned mkxp-z + build scripts) is available
+to recipients on GPLv3 terms.
+
+Before any binary release, vendor the exact upstream license texts from the
+pinned mkxp-z commit (and every other bundled component) into the release
+and record the pinned commits in NOTICE. This file is a summary of how the
+licenses combine; the upstream license texts control in case of conflict.
+
+Game data and translation patch
+-------------------------------
+This repository contains no game data and no patch archive. The game itself
+and its assets are not covered by the licenses above, and nothing in this
+repository grants any rights to them. Users supply their own lawful copy.
+The downloadable Indonesian patch is a separate release artifact; its
+redistribution terms are stated with that artifact, not here.

@@ -1,0 +1,41 @@
+# NOTICE — atribusi pihak ketiga
+
+Shell `id.portify.blacksouls` v1.0.0 menggabungkan komponen pihak ketiga
+berikut. Daftar ini wajib dilengkapi dengan commit/versi persis yang dipakai
+build rilis sebelum APK didistribusikan (lihat
+[`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md)).
+
+## mkxp-z
+
+- Peran: engine RPG Maker XP/VX/VX Ace (native, `arm64-v8a`), package
+  `com.hatkid.mkxpz.*`.
+- Lisensi: GPL-2.0-or-later. Karena digabungkan dengan OpenSSL, biner
+  gabungan yang didistribusikan efektif tunduk pada GPLv3 — lihat
+  [`LICENSE`](LICENSE).
+- Commit upstream yang dipin: **TODO(maintainer)** — catat hash commit
+  persis dan URL repo upstream/fork yang dipakai, lalu sertakan teks lisensi
+  upstream apa adanya di artefak rilis.
+
+## OpenSSL
+
+- Peran: pustaka kriptografi yang ditautkan mkxp-z.
+- Lisensi: Apache-2.0 (OpenSSL 3.x) — **TODO(maintainer)**: konfirmasi versi
+  persis yang ditautkan dan sertakan teks lisensi + atribusi upstream apa
+  adanya. Jika ternyata memakai OpenSSL 1.1.1 atau lebih lama, lisensinya
+  adalah lisensi OpenSSL/SSLeay lama dan teksnya harus disertakan sebagai
+  gantinya.
+
+## Komponen lain
+
+- **TODO(maintainer)**: lengkapi dari dependency lockfile / daftar pustaka
+  native hasil build final (mis. pustaka audio/grafik/font yang ditautkan
+  mkxp-z dan dependensi Android apa pun yang ditambahkan shell). Setiap
+  komponen: nama, versi/commit, lisensi (SPDX), dan teks lisensi upstream
+  disertakan di artefak rilis. Jangan merilis APK bila daftar ini belum
+  cocok dengan biner yang benar-benar dikirim.
+
+## Bukan bagian dari atribusi ini
+
+Data game Black Souls, asetnya, dan isi patch terjemahan tidak disertakan di
+repo ini dan tidak dilisensikan oleh berkas ini. Nama game disebut hanya
+untuk mengidentifikasi kompatibilitas shell.
