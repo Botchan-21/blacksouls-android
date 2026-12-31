@@ -1,0 +1,57 @@
+# --- Data game: TIDAK PERNAH masuk repo -------------------------------------
+# Pengguna mengimpor salinan game-nya sendiri; repo ini hanya shell + tools.
+*.rgss3a
+*.rgss2a
+*.rgssad
+*.rvdata2
+*.rvdata
+Game.ini
+/Data/
+/Audio/
+/Graphics/
+/Fonts/
+/System/
+Save*.rvdata
+*.sav
+
+# Patch terjemahan adalah artefak rilis terpisah, bukan isi repo.
+black-souls-id-*.zip
+black-souls-id-*.zip.sha256
+/patch.zip
+*.zip
+
+# --- Artefak build & penandatanganan -----------------------------------------
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+key.properties
+local.properties
+.gradle/
+build/
+app/build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.so
+*.a
+*.o
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Python tools --------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+
+# --- Editor / OS ---------------------------------------------------------------
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
